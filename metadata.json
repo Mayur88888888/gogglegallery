@@ -1,6 +1,0 @@
-{
-  "name": "Google AI Edge Gallery",
-  "description": "Explore and run on-device generative AI models, agent skills, multimodal chat, semantic media search, and benchmarks.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
